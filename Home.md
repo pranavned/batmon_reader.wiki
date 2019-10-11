@@ -12,6 +12,6 @@ It will allow you to manage your batteries by providing information on charge
 status and adjusting charge levels of cells. Batmon offers real-time information
 on the state of the batteries instead of monitoring a battery pack externally before use.
 
-For more information, click here.
+For more information, [click here](https://github.com/rotoye/batmon_reader/wiki/Specifications).
 
-Batmon also supports integration with PX4 and Arduino. For a guide on how to do so, click here. 
+Batmon also supports integration with PX4 and Arduino. For a guide on how to do so, [click here](https://github.com/rotoye/batmon_reader/wiki/Integration). 
