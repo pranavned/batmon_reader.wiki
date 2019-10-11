@@ -14,4 +14,4 @@ on the state of the batteries instead of monitoring a battery pack externally be
 
 For more information, [click here](https://github.com/rotoye/batmon_reader/wiki/Specifications).
 
-Batmon also supports integration with PX4 and Arduino. For a guide on how to do so, [click here](https://github.com/rotoye/batmon_reader/wiki/Integration). 
+Batmon also supports integration with PX4 and Arduino. For a guide on how to do so, [click here](https://github.com/rotoye/batmon_reader). 
