@@ -4,4 +4,6 @@
 </html>
 
 ***
-     Batmon is a smart battery monitor for usage in drones. It can accurately read the charge of your batteries and helps manage charge during storage. 
+     Batmon is a smart battery monitor for usage in drones. It will allow you to manage your batteries by providing information on charge status and adjusting charge levels of cells. For more information, click here.
+
+     Batmon also supports integration with PX4 and Arduino. For a guide on how to do so, click here.
